@@ -1,0 +1,6 @@
+bin/
+*.class
+.settings/
+*.jar
+*.war
+.DS_Store
